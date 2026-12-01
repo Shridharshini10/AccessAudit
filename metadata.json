@@ -1,0 +1,6 @@
+{
+  "name": "Accessify WCAG Auditor",
+  "description": "AI-assisted accessibility auditor scanning pages for WCAG compliance with automated code fixes, remediation tracking, and stakeholder PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
